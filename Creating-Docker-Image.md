@@ -34,4 +34,14 @@ run it by doing
 docker run -p 8080:8080 name_of_your_docker_image
 ```
 
-continued...
+(11) AFter running
+After we run the container we want to open up another command prompt and communicate with it to see if it works
+
+(12) Send the texts in the following format
+
+```
+curl -X POST http://localhost:8080/invocations -H "Content-Type: application/json" -d "{\"inputs\": [\"Hi tom said that he will remodel my house\"]}"
+```
+
+(13) response
+the model should respond with 0 or 1
